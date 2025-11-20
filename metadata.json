@@ -1,0 +1,5 @@
+{
+  "name": "FlashMind",
+  "description": "Um app de flashcards com repetição espaçada, otimizado para mobile.",
+  "requestFramePermissions": []
+}
